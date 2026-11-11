@@ -7,7 +7,7 @@
 %global __strip /bin/true
 
 Name:           golang
-Version:        1.27.3
+Version:        1.27.4
 Release:        2%{?dist}
 Summary:        The Go Programming Language
 License:        BSD and Public Domain
@@ -34,6 +34,9 @@ ln -s /usr/local/go/bin/gofmt %{buildroot}/usr/local/bin/gofmt
 %doc LICENSE
 
 %changelog
+* Thu Nov 12 2026 Jamie Curnow <jc@jc21.com> - 1.27.4-1
+- v1.27.4
+
 * Tue Oct 20 2026 Jamie Curnow <jc@jc21.com> - 1.27.3-1
 - v1.27.3
 

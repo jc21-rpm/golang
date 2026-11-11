@@ -3,6 +3,6 @@
   "publish": {
     "PACKAGE": "golang",
     "GH_USER": "jc21-rpm",
-    "VERSION": "1.27.3"
+    "VERSION": "1.27.4"
   }
 }
